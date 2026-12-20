@@ -1,8 +1,12 @@
 # caliper-dehumidifier
 # description 
-this is a sillca dessicent dehumidifier for my caliper case. this is made of 2 parts in where u pour the dessicent in and then 
+This is a silica desiccant dehumidifier for my Caliper case. This is made of 2 parts where u pour the desiccant in, and then u glue it together. This has reusable and re-dryable gel.
+
+## why i made it
+The reason I made this is that my caliper case is highly humid cuz my house is higly humid and i kinda love my calipers, so i take care of them even though I bought it for 12 bucks.
 
 
+<img width="666" height="489" alt="image" src="https://github.com/user-attachments/assets/24027caf-3ee7-4eee-b8d6-f0b6bf13d058" />
 
 
 
