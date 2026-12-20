@@ -1,6 +1,6 @@
 # caliper-dehumidifier
-
-
+# description 
+this is a sillca dessicent dehumidifier for my caliper case. this is made of 2 parts in where u pour the dessicent in and then 
 
 
 
